@@ -1,3 +1,5 @@
+References and notes for papers discussing personality traits as it relates to their usefulness when describing human behaviour.
+
 ## Borghans et al. (2008)
 
 Borghans, L., Duckworth, A.L., Heckman, J.J. and Ter Weel, B., 2008. The economics and psychology of personality traits. Journal of human Resources, 43(4), pp.972-1059.
