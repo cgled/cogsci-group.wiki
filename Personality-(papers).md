@@ -1,4 +1,4 @@
-References and notes for papers discussing personality traits as it relates to their usefulness when describing human behaviour.
+References and notes for papers discussing personality traits as it relates to their usefulness in describing human behaviour.
 
 ## Borghans et al. (2008)
 
