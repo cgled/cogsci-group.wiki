@@ -20,3 +20,7 @@ Soane, E. and Chmiel, N., 2005. Are risk preferences consistent?: The influence 
 
 Welsh, M.B., Alhakim, A., Ball, F., Dunstan, J. and Begg, S., 2011. Do personality traits affect decision-making ability: can MBTI type predict biases?. The APPEA Journal, 51(1), pp.359-368.
 
+## Steyvers et al. (2009)
+
+Steyvers, M., Lee, M.D. and Wagenmakers, E.J., 2009. A Bayesian analysis of human decision-making on bandit problems. Journal of Mathematical Psychology, 53(3), pp.168-179.
+
