@@ -23,3 +23,6 @@ Steyvers, M., Lee, M.D. and Wagenmakers, E.J., 2009. A Bayesian analysis of huma
 ## Welsh et al. (2011)
 
 Welsh, M.B., Alhakim, A., Ball, F., Dunstan, J. and Begg, S., 2011. Do personality traits affect decision-making ability: can MBTI type predict biases?. The APPEA Journal, 51(1), pp.359-368.
+
+## Avrahami (2017)
+Avrahami Kareev & Fiedler, 2017. The dynamics of choice in a changing world: Effects of full and partial feedback 
