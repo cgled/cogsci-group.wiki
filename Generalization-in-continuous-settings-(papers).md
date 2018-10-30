@@ -69,6 +69,10 @@ McDaniel, M. A., Dimperio, E., Griego, J. A., & Busemeyer, J. R. (2009). Predict
 
 Shanks, D. R. (1987). Acquisition functions in causality judgment. Learning and Motivation, 18, 147–166.
 
+## Speekenbrink and Shanks (2010)
+
+Speekenbrink, M., & Shanks, D. R. (2010). Learning in a changing environment. Journal of Experimental Psychology: General, 139(2), 266.
+
 ## Summers et al. (1969)
 
 Summers, S. A., Summers, R. C., & Karkau, V. T. (1969). Judgments based on different functional relationships between interacting cues and a criterion. The American Journal of Psychology, 82(2), 203–211.
