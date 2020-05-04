@@ -1,7 +1,12 @@
+# Cropper 2019
+
+"Playgol: learning programs through play"
+https://arxiv.org/abs/1904.08993
+
 # Ellis et al. 2018
 
-"DREAMCODER: Bootstrapping Domain-Specific Languages forNeurally-Guided Bayesian Program Learning"
-https://uclnlp.github.io/nampi/extended_abstracts/ellis.pdf
+"Bootstrapping Domain-Specific Languages forNeurally-Guided Bayesian Program Learning"
+http://papers.nips.cc/paper/8006-learning-libraries-of-subroutines-for-neurallyguided-bayesian-program-induction.pdf
 
 # Perov 2018
 
