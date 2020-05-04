@@ -1,3 +1,8 @@
+# Ellis et al. 2018
+
+"DREAMCODER: Bootstrapping Domain-Specific Languages forNeurally-Guided Bayesian Program Learning"
+https://uclnlp.github.io/nampi/extended_abstracts/ellis.pdf
+
 # Perov 2018
 
 "Inference Over Programs That Make Predictions" by Yura Perov
