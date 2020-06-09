@@ -8,6 +8,11 @@ https://arxiv.org/abs/1904.08993
 "Bootstrapping Domain-Specific Languages forNeurally-Guided Bayesian Program Learning"
 http://papers.nips.cc/paper/8006-learning-libraries-of-subroutines-for-neurallyguided-bayesian-program-induction.pdf
 
+## Perov and Wood 2016
+
+"Automatic sampler discovery via probabilistic programming and approximate bayesian computation"
+http://www.robots.ox.ac.uk/~fwood/assets/pdf/perov-agi-2016.pdf
+
 ## Perov 2018
 
 "Inference Over Programs That Make Predictions" by Yura Perov
